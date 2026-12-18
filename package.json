@@ -1,0 +1,31 @@
+{
+  "name": "opencode-kling-ai-cn",
+  "version": "1.6.2",
+  "description": "可灵 AI (Kling AI China) 官方 OpenCode 插件 — 自动注册国内区远程 OAuth 2.1 MCP（klingai.com/mcp/plugin）与官方多模态 Skills。",
+  "type": "module",
+  "main": "./index.ts",
+  "files": [
+    "index.ts",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "kling",
+    "kling-ai",
+    "klingai-cn",
+    "mcp",
+    "image-generation",
+    "video-generation",
+    "audio-generation"
+  ],
+  "author": "KLING AI <chenweibiao@kuaishou.com>",
+  "license": "MIT",
+  "homepage": "https://klingai.com/app/mcp/guide",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/klingai-developer/opencode-kling-ai-cn.git"
+  }
+}
