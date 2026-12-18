@@ -29,3 +29,8 @@ opencode mcp auth kling-ai-cn
 ```
 
 可灵官方 MCP 指南：https://klingai.com/app/mcp/guide
+
+## 核心亮点 — 支持可灵 4.5 Preview
+
+- **可灵 4.5 Preview（`kling-video-v4_5_preview`）** *（以 `who_am_i` 实时下发为准）*：支持单次 **3–45 秒** 超长镜头直出、最高 **16,000 Token** 复杂长提示词遵循，以及 **480p 样片生成 → `draft_to_final_video` 一键升级 1080p**。
+- **全模态 MCP 能力**：覆盖文/图生图、文/图生视频、全能参考（`omni_ref_video`）、动作控制（`motion_control`）、主体库（`element_*`）、可灵 Audio 1.0 与灵感值检查（`query_membership_and_credits`）。
